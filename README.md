@@ -118,8 +118,8 @@ This structure keeps business areas separated while allowing common interface el
 > React Native iOS or Android development environment is required.
 
 ```bash
-git clone https://github.com/Emirbal23/Pttmobil.git
-cd Pttmobil
+git clone https://github.com/Emirbal23/staj-projesi.git
+cd staj-projesi
 npm install
 ```
 
